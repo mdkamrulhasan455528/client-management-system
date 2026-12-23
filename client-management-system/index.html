@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexClient — Modern Client Management System</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom Raw CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Minimalist Glassmorphic White Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-glass sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fa-solid fa-layer-group text-success me-2"></i>NexClient<span class="brand-dot"></span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bento-features">Platform</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin/dashboard.html">Admin Panel</a></li>
+                    <li class="nav-item"><a class="nav-link" href="user/dashboard.html">Client Portal</a></li>
+                </ul>
+                <div class="d-flex gap-2 mt-3 mt-lg-0">
+                    <a href="login.html" class="btn btn-outline-dark rounded-pill px-4 fw-semibold btn-sm d-flex align-items-center">Sign In</a>
+                    <a href="register.html" class="btn btn-ink btn-sm">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Split-Screen Modern SaaS Hero -->
+    <header class="saas-hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- Left Editorial Column -->
+                <div class="col-lg-6">
+                    <div class="hero-pill mb-3">
+                        <i class="fa-solid fa-sparkles"></i> Next-Gen CRM & Client Workspace
+                    </div>
+                    <h1 class="hero-headline mb-4">
+                        Turn Every Client Into a <span class="text-gradient">Long-Term Partner.</span>
+                    </h1>
+                    <p class="text-secondary fs-5 mb-4" style="line-height: 1.65;">
+                        Track client onboarding, active project milestones, contracts, and billing updates from one clean, distraction-free workspace.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mb-5">
+                        <a href="#request-box" class="btn btn-emerald">
+                            Start a Project <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                        <a href="admin/dashboard.html" class="btn btn-outline-dark rounded-pill px-4 py-2 fw-semibold">
+                            <i class="fa-solid fa-desktop me-2"></i>Live Dashboard
+                        </a>
+                    </div>
+
+                    <!-- Social Proof Avatars -->
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="avatar-stack">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=120&q=80" alt="Client 1">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&q=80" alt="Client 2">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=80" alt="Client 3">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=120&q=80" alt="Client 4">
+                        </div>
+                        <div>
+                            <div class="fw-bold small">Trusted by 140+ Agencies</div>
+                            <div class="text-muted" style="font-size: 0.78rem;">4.9/5 average client satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual Column with Floating Cards -->
+                <div class="col-lg-6">
+                    <div class="hero-visual-wrap">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="Team Collaboration" class="hero-main-img">
+
+                        <!-- Floating Widget 1 -->
+                        <div class="floating-widget widget-top">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="bg-success bg-opacity-10 text-success rounded-3 p-2 px-3">
+                                    <i class="fa-solid fa-chart-line fa-lg"></i>
+                                </div>
+                                <div>
+                                    <div class="text-muted" style="font-size: 0.72rem; font-weight: 600;">ON-TIME DELIVERY</div>
+                                    <div class="fw-extrabold fs-5 mb-0">98.4%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Widget 2 -->
+                        <div class="floating-widget widget-bottom">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="bg-dark text-white rounded-3 p-2 px-3">
+                                    <i class="fa-solid fa-check-double"></i>
+                                </div>
+                                <div>
+                                    <div class="fw-bold small">Apex Tech Portal</div>
+                                    <div class="text-success" style="font-size: 0.75rem; font-weight: 600;">● Milestone Approved</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Asymmetric Bento-Grid Features Section -->
+    <section id="bento-features" class="py-5 my-4">
+        <div class="container">
+            <div class="row align-items-end mb-5">
+                <div class="col-lg-7">
+                    <span class="text-success fw-bold small text-uppercase">Built for Clarity</span>
+                    <h2 class="fw-extrabold display-6 mt-1 mb-0" style="letter-spacing: -0.8px;">Everything Your Agency Needs in a Bento Workspace</h2>
+                </div>
+                <div class="col-lg-5 text-lg-end mt-3 mt-lg-0">
+                    <p class="text-secondary mb-0">No messy spreadsheets. Keep client records, deadlines, and budgets organized in real time.</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Large Dark Bento Card -->
+                <div class="col-lg-7">
+                    <div class="bento-card bento-dark d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="bento-icon bg-success bg-opacity-25 text-success">
+                                <i class="fa-solid fa-users-viewfinder"></i>
+                            </div>
+                            <h3 class="fw-bold mb-2">360° Centralized Client Directory</h3>
+                            <p class="text-light opacity-75 mb-4">Access every client's company details, assigned account manager, active contracts, and contact history within two clicks.</p>
+                        </div>
+                        <div class="p-3 rounded-4 bg-white bg-opacity-10 border border-secondary border-opacity-25">
+                            <div class="d-flex justify-content-between small mb-2">
+                                <span>Active Enterprise Retainers</span>
+                                <span class="text-success fw-bold">84% Capacity</span>
+                            </div>
+                            <div class="progress" style="height: 8px; background: rgba(255,255,255,0.15);">
+                                <div class="progress-bar bg-success" style="width: 84%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Vibrant Emerald Card -->
+                <div class="col-lg-5">
+                    <div class="bento-card bento-emerald d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="bento-icon bg-white bg-opacity-25 text-white">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <h3 class="fw-bold mb-2">Instant Status Approvals</h3>
+                            <p class="opacity-90 mb-4">Admins can review ongoing deliverables and update project status from In-Progress to Completed in one click.</p>
+                        </div>
+                        <a href="admin/manage-projects.html" class="btn btn-light rounded-pill fw-bold text-dark align-self-start px-4 btn-sm">
+                            Open Tracker <i class="fa-solid fa-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Bottom Row 3 Clean Cards -->
+                <div class="col-md-4">
+                    <div class="bento-card">
+                        <div class="bento-icon bg-primary bg-opacity-10 text-primary">
+                            <i class="fa-solid fa-file-contract"></i>
+                        </div>
+                        <h5 class="fw-bold">Contract & Budget Control</h5>
+                        <p class="text-secondary small mb-0">Keep project fees, invoice statuses, and renewal dates transparent for both teams.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bento-card">
+                        <div class="bento-icon bg-warning bg-opacity-10 text-warning">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h5 class="fw-bold">Role-Based Portals</h5>
+                        <p class="text-secondary small mb-0">Dedicated separate workspaces for Agency Administrators and Registered Clients.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bento-card">
+                        <div class="bento-icon bg-info bg-opacity-10 text-info">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </div>
+                        <h5 class="fw-bold">Live Instant Search</h5>
+                        <p class="text-secondary small mb-0">Filter hundreds of client records and service entries instantly with zero page reload.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Overlay Service Showcase -->
+    <section class="py-5 bg-white border-top border-bottom">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
+                <div>
+                    <span class="text-success fw-bold small text-uppercase">What We Deliver</span>
+                    <h2 class="fw-extrabold mt-1 mb-0">Featured Client Solutions</h2>
+                </div>
+                <a href="services.html" class="btn btn-outline-dark rounded-pill px-4 btn-sm fw-semibold mt-2">View All Services</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="showcase-card">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80" alt="Web Engineering">
+                        <div class="showcase-overlay">
+                            <span class="badge bg-success align-self-start mb-2">Development</span>
+                            <h4 class="fw-bold mb-1">Custom Web Platforms</h4>
+                            <p class="small text-light opacity-75 mb-0">Scalable frontend portals and enterprise websites.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="showcase-card">
+                        <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=700&q=80" alt="UI UX Design">
+                        <div class="showcase-overlay">
+                            <span class="badge bg-info text-dark align-self-start mb-2">Product Design</span>
+                            <h4 class="fw-bold mb-1">UI/UX Design Systems</h4>
+                            <p class="small text-light opacity-75 mb-0">Human-centered interfaces and brand guidelines.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="showcase-card">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80" alt="Growth Analytics">
+                        <div class="showcase-overlay">
+                            <span class="badge bg-warning text-dark align-self-start mb-2">Analytics</span>
+                            <h4 class="fw-bold mb-1">Growth & Digital Strategy</h4>
+                            <p class="small text-light opacity-75 mb-0">Conversion tracking and monthly performance reports.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Split Dark Client Onboarding Request Box -->
+    <section id="request-box" class="py-5 my-4">
+        <div class="container">
+            <div class="cta-split-box p-4 p-lg-5">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-5">
+                        <span class="badge bg-success bg-opacity-25 text-success px-3 py-2 rounded-pill mb-3">Quick Onboarding</span>
+                        <h2 class="fw-extrabold mb-3">Ready to Onboard a New Project?</h2>
+                        <p class="text-light opacity-75 mb-4">Submit your company requirements below and our client success desk will assign a project manager within 24 hours.</p>
+                        <div class="d-flex flex-column gap-2 small text-light opacity-75">
+                            <div><i class="fa-solid fa-circle-check text-success me-2"></i>Dedicated Client Portal Access</div>
+                            <div><i class="fa-solid fa-circle-check text-success me-2"></i>Transparent Fixed & Retainer Pricing</div>
+                            <div><i class="fa-solid fa-circle-check text-success me-2"></i>Weekly Milestone Reports</div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="cta-form-panel">
+                            <h5 class="fw-bold mb-3">Request Client Consultation</h5>
+                            <form onsubmit="showDemoAlert(event, 'Consultation Request Received! Our team will contact you shortly.')">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label small fw-semibold">Full Name / Company *</label>
+                                        <input type="text" class="form-control bg-light border-0 py-2" placeholder="e.g. Apex Digital Ltd." required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label small fw-semibold">Work Email *</label>
+                                        <input type="email" class="form-control bg-light border-0 py-2" placeholder="name@company.com" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label small fw-semibold">Service Needed *</label>
+                                        <select class="form-select bg-light border-0 py-2" required>
+                                            <option value="">Select a service...</option>
+                                            <option>Custom Web Platform</option>
+                                            <option>UI/UX Design System</option>
+                                            <option>Growth & Analytics</option>
+                                            <option>Dedicated Tech Retainer</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label small fw-semibold">Estimated Budget</label>
+                                        <select class="form-select bg-light border-0 py-2">
+                                            <option>25,000 - 50,000 BDT</option>
+                                            <option>50,000 - 1,50,000 BDT</option>
+                                            <option>1,50,000+ BDT</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-ink w-100 py-2 mt-2">
+                                            Submit Project Inquiry <i class="fa-solid fa-paper-plane ms-2"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="footer-minimal">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h5 class="fw-extrabold text-dark mb-1">NexClient<span class="brand-dot"></span></h5>
+                    <p class="small mb-0">Client Management System • Gazipur Sadar, Bangladesh</p>
+                </div>
+                <div class="col-md-6 text-md-end mt-3 mt-md-0">
+                    <p class="small mb-0">&copy; 2026 NexClient CMS. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS & Custom Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

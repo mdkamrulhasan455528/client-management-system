@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services & Packages | NexClient CMS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Glassmorphic White Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-glass sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fa-solid fa-layer-group text-success me-2"></i>NexClient<span class="brand-dot"></span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Overview</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin/dashboard.html">Admin Panel</a></li>
+                    <li class="nav-item"><a class="nav-link" href="user/dashboard.html">Client Portal</a></li>
+                </ul>
+                <div class="d-flex gap-2 mt-3 mt-lg-0">
+                    <a href="login.html" class="btn btn-outline-dark rounded-pill px-4 fw-semibold btn-sm d-flex align-items-center">Sign In</a>
+                    <a href="register.html" class="btn btn-ink btn-sm">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header & Search Filter -->
+    <section class="saas-hero py-5">
+        <div class="container text-center">
+            <div class="hero-pill mb-3">
+                <i class="fa-solid fa-cubes"></i> Transparent Agency Pricing
+            </div>
+            <h1 class="fw-extrabold display-6 mb-2" style="letter-spacing: -0.8px;">Explore Client Service Packages</h1>
+            <p class="text-secondary mx-auto mb-4" style="max-width: 600px;">
+                Search by service title or filter by department to find the right solution for your organization.
+            </p>
+
+            <!-- Search & Category Bar -->
+            <div class="row justify-content-center g-3">
+                <div class="col-md-5">
+                    <div class="input-group shadow-sm rounded-pill overflow-hidden bg-white border">
+                        <span class="input-group-text bg-white border-0 ps-3 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
+                        <input type="text" id="serviceSearchInput" onkeyup="filterServices()" class="form-control border-0 py-2" placeholder="Search services (e.g. Web, UI, SEO)...">
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <select id="categoryFilterSelect" onchange="filterServices()" class="form-select rounded-pill shadow-sm py-2 px-3">
+                        <option value="all">All Categories</option>
+                        <option value="development">Development</option>
+                        <option value="design">Design</option>
+                        <option value="marketing">Marketing</option>
+                        <option value="support">IT Support</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-lg-4 col-md-6 service-item" data-name="Custom Corporate Web Portal" data-category="development">
+                    <div class="bento-card p-0 overflow-hidden d-flex flex-column">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=650&q=80" alt="Web Portal" style="height: 200px; width: 100%; object-fit: cover;">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="status-pill status-completed">Development</span>
+                                <span class="fw-bold text-dark">45,000 BDT</span>
+                            </div>
+                            <h5 class="fw-bold mb-2">Custom Corporate Web Portal</h5>
+                            <p class="text-secondary small mb-4">Responsive multi-page website with admin dashboard, SEO structure, and fast performance.</p>
+                            <a href="index.html#request-box" class="btn btn-ink w-100 btn-sm mt-auto">Request Package</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-lg-4 col-md-6 service-item" data-name="UI UX Product Design System" data-category="design">
+                    <div class="bento-card p-0 overflow-hidden d-flex flex-column">
+                        <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=650&q=80" alt="UI UX Design" style="height: 200px; width: 100%; object-fit: cover;">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="status-pill status-progress">Design</span>
+                                <span class="fw-bold text-dark">30,000 BDT</span>
+                            </div>
+                            <h5 class="fw-bold mb-2">UI/UX Product Design System</h5>
+                            <p class="text-secondary small mb-4">Interactive wireframes, high-fidelity Figma prototypes, and reusable UI component kit.</p>
+                            <a href="index.html#request-box" class="btn btn-ink w-100 btn-sm mt-auto">Request Package</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-lg-4 col-md-6 service-item" data-name="SEO Growth and Analytics Campaign" data-category="marketing">
+                    <div class="bento-card p-0 overflow-hidden d-flex flex-column">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=650&q=80" alt="Analytics" style="height: 200px; width: 100%; object-fit: cover;">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="status-pill status-pending">Marketing</span>
+                                <span class="fw-bold text-dark">22,000 BDT/mo</span>
+                            </div>
+                            <h5 class="fw-bold mb-2">SEO & Growth Analytics</h5>
+                            <p class="text-secondary small mb-4">Keyword optimization, conversion tracking dashboards, and monthly executive reports.</p>
+                            <a href="index.html#request-box" class="btn btn-ink w-100 btn-sm mt-auto">Request Package</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="col-lg-4 col-md-6 service-item" data-name="E-Commerce Storefront Build" data-category="development">
+                    <div class="bento-card p-0 overflow-hidden d-flex flex-column">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=650&q=80" alt="E-Commerce" style="height: 200px; width: 100%; object-fit: cover;">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="status-pill status-completed">Development</span>
+                                <span class="fw-bold text-dark">65,000 BDT</span>
+                            </div>
+                            <h5 class="fw-bold mb-2">E-Commerce Storefront Build</h5>
+                            <p class="text-secondary small mb-4">Complete online catalog, smart cart experience, order tracking, and mobile checkout UI.</p>
+                            <a href="index.html#request-box" class="btn btn-ink w-100 btn-sm mt-auto">Request Package</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="col-lg-4 col-md-6 service-item" data-name="Brand Identity and Visual Guidelines" data-category="design">
+                    <div class="bento-card p-0 overflow-hidden d-flex flex-column">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=650&q=80" alt="Branding" style="height: 200px; width: 100%; object-fit: cover;">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="status-pill status-progress">Design</span>
+                                <span class="fw-bold text-dark">18,000 BDT</span>
+                            </div>
+                            <h5 class="fw-bold mb-2">Brand Identity & Guidelines</h5>
+                            <p class="text-secondary small mb-4">Corporate logo suite, typography hierarchy, color palette, and social media templates.</p>
+                            <a href="index.html#request-box" class="btn btn-ink w-100 btn-sm mt-auto">Request Package</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="col-lg-4 col-md-6 service-item" data-name="24 7 Cloud Server Maintenance" data-category="support">
+                    <div class="bento-card p-0 overflow-hidden d-flex flex-column">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=650&q=80" alt="IT Support" style="height: 200px; width: 100%; object-fit: cover;">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="status-pill status-completed">IT Support</span>
+                                <span class="fw-bold text-dark">15,000 BDT/mo</span>
+                            </div>
+                            <h5 class="fw-bold mb-2">24/7 Cloud & Security Retainer</h5>
+                            <p class="text-secondary small mb-4">Automated backups, SSL & security patching, uptime monitoring, and priority tech desk.</p>
+                            <a href="index.html#request-box" class="btn btn-ink w-100 btn-sm mt-auto">Request Package</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-minimal text-center">
+        <div class="container">
+            <p class="small mb-0">&copy; 2026 NexClient CMS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

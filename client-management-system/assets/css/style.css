@@ -1,0 +1,351 @@
+/* Plus Jakarta Sans Font (Fresh SaaS Look) */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --ink: #0f172a;
+    --ink-soft: #475569;
+    --emerald: #10b981;
+    --emerald-dark: #059669;
+    --canvas: #f8fafc;
+    --surface: #ffffff;
+    --border-soft: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background-color: var(--canvas);
+    color: var(--ink);
+    overflow-x: hidden;
+}
+
+/* Clean Glassmorphic White Navbar */
+.navbar-glass {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-soft);
+    padding: 14px 0;
+}
+
+.navbar-glass .navbar-brand {
+    font-weight: 800;
+    font-size: 1.35rem;
+    color: var(--ink) !important;
+    letter-spacing: -0.5px;
+}
+
+.brand-dot {
+    width: 10px;
+    height: 10px;
+    background: var(--emerald);
+    border-radius: 50%;
+    display: inline-block;
+    margin-left: 3px;
+}
+
+.navbar-glass .nav-link {
+    color: var(--ink-soft) !important;
+    font-weight: 600;
+    font-size: 0.92rem;
+    margin: 0 8px;
+    transition: color 0.2s ease;
+}
+
+.navbar-glass .nav-link:hover,
+.navbar-glass .nav-link.active {
+    color: var(--emerald-dark) !important;
+}
+
+.btn-ink {
+    background: var(--ink);
+    color: #ffffff;
+    border-radius: 50px;
+    font-weight: 600;
+    padding: 9px 22px;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn-ink:hover {
+    background: var(--emerald-dark);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.btn-emerald {
+    background: var(--emerald);
+    color: #ffffff;
+    border-radius: 50px;
+    font-weight: 600;
+    padding: 10px 24px;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn-emerald:hover {
+    background: var(--emerald-dark);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Split-Screen SaaS Hero with Subtle Dot Grid */
+.saas-hero {
+    background-color: #ffffff;
+    background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+    background-size: 26px 26px;
+    padding: 75px 0 85px;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ecfdf5;
+    color: var(--emerald-dark);
+    border: 1px solid #a7f3d0;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.hero-headline {
+    font-size: 3.1rem;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1.2px;
+    color: var(--ink);
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, #059669, #0ea5e9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Avatar Stack */
+.avatar-stack {
+    display: flex;
+    align-items: center;
+}
+
+.avatar-stack img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2.5px solid #ffffff;
+    margin-left: -10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.avatar-stack img:first-child {
+    margin-left: 0;
+}
+
+/* Right Hero Visual Composition */
+.hero-visual-wrap {
+    position: relative;
+}
+
+.hero-main-img {
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.18);
+}
+
+.floating-widget {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border-soft);
+    border-radius: 16px;
+    padding: 14px 18px;
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.12);
+    animation: floatY 4s ease-in-out infinite;
+}
+
+.widget-top {
+    top: 24px;
+    left: -24px;
+}
+
+.widget-bottom {
+    bottom: 24px;
+    right: -18px;
+    animation-delay: 1.5s;
+}
+
+@keyframes floatY {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+/* Bento Grid Cards */
+.bento-card {
+    background: var(--surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 22px;
+    padding: 30px;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.bento-card:hover {
+    border-color: var(--emerald);
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.06);
+}
+
+.bento-dark {
+    background: linear-gradient(145deg, #0f172a, #1e293b);
+    color: #ffffff;
+    border: none;
+}
+
+.bento-emerald {
+    background: linear-gradient(145deg, #059669, #10b981);
+    color: #ffffff;
+    border: none;
+}
+
+.bento-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    margin-bottom: 18px;
+}
+
+/* Modern Overlay Showcase Cards */
+.showcase-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 310px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.showcase-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.showcase-card:hover img {
+    transform: scale(1.08);
+}
+
+.showcase-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.92) 15%, rgba(15, 23, 42, 0.15) 65%, transparent);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 24px;
+    color: #ffffff;
+}
+
+/* Split Dark Request CTA Box */
+.cta-split-box {
+    background: var(--ink);
+    color: #ffffff;
+    border-radius: 26px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.25);
+}
+
+.cta-form-panel {
+    background: #ffffff;
+    color: var(--ink);
+    border-radius: 20px;
+    padding: 32px;
+}
+
+/* Light Minimalist Dashboard Sidebar (Fresh Design for Admin & User Panels) */
+.sidebar-light {
+    min-height: 100vh;
+    background: #ffffff;
+    border-right: 1px solid var(--border-soft);
+}
+
+.sidebar-light .nav-link {
+    color: var(--ink-soft);
+    padding: 11px 16px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: all 0.2s ease;
+}
+
+.sidebar-light .nav-link:hover {
+    background: #f1f5f9;
+    color: var(--ink);
+}
+
+.sidebar-light .nav-link.active {
+    background: #ecfdf5;
+    color: var(--emerald-dark);
+}
+
+/* Stat Cards for Dashboards */
+.dash-metric-card {
+    background: #ffffff;
+    border: 1px solid var(--border-soft);
+    border-radius: 16px;
+    padding: 22px;
+    height: 100%;
+}
+
+/* Modern Pill Status Badges */
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.status-completed {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.status-progress {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.status-pending {
+    background: #fffbeb;
+    color: #d97706;
+}
+
+/* Minimal Footer */
+.footer-minimal {
+    background: #ffffff;
+    border-top: 1px solid var(--border-soft);
+    padding: 45px 0 25px;
+    color: var(--ink-soft);
+}
+
+@media (max-width: 991px) {
+    .hero-headline { font-size: 2.2rem; }
+    .widget-top, .widget-bottom { position: static; margin-top: 12px; animation: none; }
+}
